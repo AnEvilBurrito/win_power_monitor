@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AnEvilBurrito.wpm
+PackageVersion: 0.1.8
+PackageLocale: en-US
+Publisher: AnEvilBurrito
+PublisherUrl: https://github.com/AnEvilBurrito
+PublisherSupportUrl: https://github.com/AnEvilBurrito/win_power_monitor/issues
+PackageName: Windows Power Monitor
+PackageUrl: https://github.com/AnEvilBurrito/win_power_monitor
+Moniker: wpm-burrito
+License: GPL-3.0-only
+LicenseUrl: https://github.com/AnEvilBurrito/win_power_monitor/blob/v0.1.8/LICENSE
+ShortDescription: Terminal power dashboard with battery-flow monitoring, live charts, and diagnostics.
+Description: |-
+  Windows Power Monitor (wpm) displays battery charge and discharge power,
+  voltage, current, percentage, and session statistics in a terminal dashboard.
+  It includes a numeric Windows tray icon, themes, CSV logging, and JSON exports.
+  
+  Please note that wpm cannot measure systems power consumption and it is currently 
+  only capable of measuring battery discharge / charge power. 
+Tags:
+  - battery
+  - monitoring
+  - power
+  - terminal
+ReleaseNotesUrl: https://github.com/AnEvilBurrito/win_power_monitor/releases/tag/v0.1.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
