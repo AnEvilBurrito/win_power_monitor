@@ -41,14 +41,11 @@ files. Verify the checksum before extracting, and stop if it does not match.
 
 ### Windows
 
-Requires **Windows 10 or 11 (x64)**. No Rust installation, separate runtime,
-service, or administrator elevation is required to run the portable executable;
-local security policies still apply.
+Install through WinGet 
 
-1. Download the latest `wpm-v<version>-windows-x64.zip` from the
-   [Releases page](https://github.com/AnEvilBurrito/win_power_monitor/releases).
-2. Unzip it into a folder of your choice.
-3. Open PowerShell or Windows Terminal in the extracted folder and run:
+```powershell
+winget install wpm-burrito
+```
 
 ```powershell
 .\wpm.exe
@@ -60,11 +57,6 @@ Keep the extracted folder together. Optionally add that folder to your user
 Winget distribution is planned but is not the installation path yet.
 
 ### Linux
-
-Laptops whose battery is exposed through `/sys/class/power_supply`. Readings come
-from sysfs, so **no elevation, service, or extra runtime** is required.
-Hardware capacity reporting is developer-confirmed working. Capacity and health
-availability depend on the metadata exposed by the battery driver.
 
 Download `wpm-v0.1.8-linux-x64.tar.gz` (or the latest build) and its `.sha256` file for an x86-64
 laptop. Check the release notes for the build environment and libc requirements.
@@ -81,18 +73,9 @@ install -Dm755 wpm-v0.1.8-linux-x64/wpm ~/.local/bin/wpm
 Add `~/.local/bin` to your shell's `PATH` if it is not already there. Retain
 the extracted documentation and license with your downloaded package.
 
-There is **no Linux system tray** (not implemented; `tray` defaults to `false`)
-and no PDH-equivalent desktop power meter, so `--system-meter` only emits a
-diagnostic. `wpm` is unrelated to the Python typing-speed tool of the same name,
-which also installs to `~/.local/bin/wpm`; check `wpm --version` after installing.
-`WPM_SYSFS_ROOT` overrides the sysfs directory (fixtures, containers, tests).
+There is **no Linux system tray**.
 
-### macOS (experimental)
-
-MacBook battery flow via the bundled `ioreg` tool. No menu-bar integration or
-whole-system power measurement. Intel and Apple Silicon builds are intended;
-real-hardware validation is pending. Missing telemetry stays unavailable and
-remaining/full/design energy capacity is not reported.
+### macOS
 
 Download `wpm-v0.1.8-macos-arm64.tar.gz` for Apple Silicon or
 `wpm-v0.1.8-macos-x64.tar.gz` for Intel, plus its matching `.sha256` file.
