@@ -5,7 +5,7 @@
 A lightweight terminal power dashboard with live charts, battery diagnostics,
 themes, and simple exports. Includes a numeric tray icon on Windows.
 
-**Windows 10/11 x64 · Linux x64 · Experimental macOS Apple Silicon / Intel**
+**Windows 10/11 x64 · Linux x64 · macOS Apple Silicon / Intel**
 
 ![wpm terminal dashboard showing battery flow, history, and session statistics](docs/promo.png)
 
