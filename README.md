@@ -47,14 +47,13 @@ Install through WinGet
 winget install wpm-burrito
 ```
 
+and then run by using: 
+
 ```powershell
-.\wpm.exe
+wpm
 ```
 
-Keep the extracted folder together. Optionally add that folder to your user
-`PATH` through Windows environment settings to run `wpm` from any terminal.
-**Windows builds are unsigned**; local security policies may prevent execution.
-Winget distribution is planned but is not the installation path yet.
+You can also install wpm through the releases page via the zip file. 
 
 ### Linux
 
